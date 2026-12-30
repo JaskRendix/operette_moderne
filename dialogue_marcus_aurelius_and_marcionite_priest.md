@@ -1,16 +1,14 @@
-# Dialogue of the Earth and the Void
-
-*Marcus Aurelius and the Marcionite Priest*
-
-## Setting
-
-The banks of the Danube during the Marcomannic Wars.
-Night wind rattles the tent; a single lamp flickers beside the Emperor’s writing tablets.
+# Dialogue of Marcus Aurelius and the Marcionite Priest
 
 ## Characters
 
 - **Marcus Aurelius**, Emperor and Stoic philosopher
 - **An Anonymous Marcionite Priest**, a rebel against the material cosmos
+
+## Setting
+
+*The banks of the Danube during the Marcomannic Wars.
+Night wind rattles the tent; a single lamp flickers beside the Emperor’s writing tablets.*
 
 ---
 

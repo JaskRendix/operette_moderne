@@ -1,18 +1,17 @@
 # Dialogue of St. Gallus and the Bear of the Steinach Valley
 
-Characters
+## Characters
 
-**St. Gallus** — An Irish Monk, aging and fever-worn, who remained among the forests of Alemannia when his master Columbanus crossed the Alps. He lives in a rough hermitage beside the Steinach, convinced that creation recognizes the authority of sanctity.
+- **St. Gallus** — An Irish Monk, aging and fever-worn, who remained among the forests of Alemannia when his master Columbanus crossed the Alps. He lives in a rough hermitage beside the Steinach, convinced that creation recognizes the authority of sanctity.
+- **The Bear** — A great brown bear of the valley. Hungry, practical, and entirely indifferent to theology.
 
-**The Bear** — A great brown bear of the valley. Hungry, practical, and entirely indifferent to theology.
-
-Setting
+## Setting
 
 *Early seventh century. Winter in a dense forest near Lake Constance. Snow lies deep beneath the pines. Outside a small wooden hermitage, a fire burns against the darkness. A bear emerges from the trees as evening falls.*
 
 ---
 
-**I. The Miracle**
+## **I. The Miracle**
 
 **Gallus:**
 
@@ -32,7 +31,7 @@ The arrangement seemed favorable.
 
 ---
 
-**II. The Hierarchy of Creation**
+## **II. The Hierarchy of Creation**
 
 **Gallus:**
 
@@ -60,7 +59,7 @@ If your God resides there, then perhaps you are right.
 
 ---
 
-**III. Grace and Hunger**
+## **III. Grace and Hunger**
 
 **Gallus:**
 
@@ -88,7 +87,7 @@ It is already very simple.
 
 ---
 
-**IV. The Convenient Miracle**
+## **IV. The Convenient Miracle**
 
 **Gallus:**
 
@@ -116,7 +115,7 @@ The unusual thing is that a man offered bread first.
 
 ---
 
-**V. The Beautiful Interpretation**
+## **V. The Beautiful Interpretation**
 
 **Gallus:**
 
@@ -148,7 +147,7 @@ The forest appears sufficiently crowded without them.
 
 ---
 
-**VI. The Cold**
+## **VI. The Cold**
 
 *(Snow drifts through the darkness.)*
 
@@ -172,7 +171,7 @@ The difference is that you insist yours must signify something.
 
 ---
 
-**VII. The Hermitage**
+## **VII. The Hermitage**
 
 **Gallus:**
 
@@ -196,7 +195,7 @@ Men often mistake the path they discover for the path that was prepared.
 
 ---
 
-**VIII. The Fire**
+## **VIII. The Fire**
 
 **Gallus:**
 
@@ -224,7 +223,7 @@ From the perspective of a bear, it is appropriately sized.
 
 ---
 
-**IX. The Silent Forest**
+## **IX. The Silent Forest**
 
 *(The fire burns lower. The bear finishes the bread.)*
 

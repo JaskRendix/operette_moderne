@@ -1,17 +1,15 @@
 # Dialogue of Penelope and the Woman of San Blas
 
----
+## Characters
+
+- **Penelope** — A figure of mythical exception, whose waiting was written into epic, validated by divine intervention, and crowned with homecoming.
+- **The Woman of San Blas** — A figure of ordinary oblivion, whose decades of fidelity yielded only empty horizons and unremembered dust.
 
 ## Setting
 
-**Time and Place:** A gray, featureless stretch of littoral sand where the tides of Ithaca bleed indistinguishably into the Pacific foam. There is no land, only an endless, shifting margin between salt and earth, suspended in a permanent twilight where the sun neither rises nor sets.
+*A gray, featureless stretch of littoral sand where the tides of Ithaca bleed indistinguishably into the Pacific foam. There is no land, only an endless, shifting margin between salt and earth, suspended in a permanent twilight where the sun neither rises nor sets.
 
-**The Silent Third Presence:** A heap of sea-bleached driftwood, half-swallowed by the gray ooze—resembling both a discarded loom timber and the rib of a broken hull.
-
-## Cosmic Asymmetry:
-
-* **Penelope:** A figure of mythical exception, whose waiting was written into epic, validated by divine intervention, and crowned with homecoming.
-* **The Woman of San Blas:** A figure of ordinary oblivion, whose decades of fidelity yielded only empty horizons and unremembered dust.
+The Silent Third Presence: A heap of sea-bleached driftwood, half-swallowed by the gray ooze—resembling both a discarded loom timber and the rib of a broken hull.*
 
 ---
 
@@ -32,7 +30,7 @@ Then your gods were kinder than mine.
 
 ---
 
-## **II. The Dissection Of Meaning**
+## **II. The Dissection of Meaning**
 
 **PENELOPE:**
 

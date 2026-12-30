@@ -1,18 +1,17 @@
 # Dialogue of Columbanus and the Elder of the Western Forest
 
-Characters
+## Characters
 
-**Columbanus** — An Irish Monk, gaunt from fasting and storms, carrying the conviction that every road and every sea ultimately lead toward Providence.
+- **Columbanus** — An Irish Monk, gaunt from fasting and storms, carrying the conviction that every road and every sea ultimately lead toward Providence.
+- **The Elder** — An Elder of the Western Forest, stooped but serene, speaking with the unhurried patience of rivers and old trees.
 
-**The Elder** — An Elder of the Western Forest, stooped but serene, speaking with the unhurried patience of rivers and old trees.
-
-Setting
+## Setting
 
 *Circa 600 AD. A rocky shore somewhere beyond the western ocean. Twilight deepens beneath immense pines. Columbanus's hide-covered vessel rests upon the beach. A small fire burns at the edge of the forest. The Elder sits beside it, watching the sea that has carried the monk across the world.*
 
 ---
 
-**I. The Hidden Shore**
+## **I. The Hidden Shore**
 
 **Columbanus:**
 
@@ -26,7 +25,7 @@ You speak as though the world began when it first appeared upon your maps. My pe
 
 ---
 
-**II. The Delay of Providence**
+## **II. The Delay of Providence**
 
 **Columbanus:**
 
@@ -46,7 +45,7 @@ The snow arrives each winter without appointments. The salmon return without app
 
 ---
 
-**III. History and the Forest**
+## **III. History and the Forest**
 
 **Columbanus:**
 
@@ -66,7 +65,7 @@ Perhaps. Yet they seem less troubled by that fact than men.
 
 ---
 
-**IV. The Useful Error**
+## **IV. The Useful Error**
 
 **Columbanus:**
 
@@ -102,7 +101,7 @@ No. Only more useful.
 
 ---
 
-**V. The Discovery**
+## **V. The Discovery**
 
 **Columbanus:**
 
@@ -130,7 +129,7 @@ It feels more like a disappointment.
 
 ---
 
-**VI. The Silent World**
+## **VI. The Silent World**
 
 **Elder:**
 
@@ -162,7 +161,7 @@ Or our favorite pastime.
 
 ---
 
-**VII. The Same Stars**
+## **VII. The Same Stars**
 
 *(Night falls. The stars emerge above the ocean.)*
 

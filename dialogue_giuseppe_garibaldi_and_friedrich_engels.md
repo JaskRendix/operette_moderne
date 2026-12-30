@@ -1,4 +1,4 @@
-# Dialogue: The General and the Weaver of History
+# Dialogue of the General and the Weaver of History
 
 ## Characters
 

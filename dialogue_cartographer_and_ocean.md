@@ -1,17 +1,15 @@
 # Dialogue of the Cartographer and the Ocean
 
----
+## Characters
+
+- **The Cartographer** — A patient collector of signals, measurements, patterns, and correspondences. He believes every mystery yields eventually to sufficient observation.
+- **The Ocean** — Boundless reality itself; indifferent, ancient, and incapable of caring whether it is understood.
 
 ## Setting
 
-**Time and Place:** Beyond all known coasts, where no continent survives and no harbor can be named. The sky is colorless. The sea is immeasurable. There are no waves, only vast undulations that make distance appear and disappear like a thought half remembered.
+*Beyond all known coasts, where no continent survives and no harbor can be named. The sky is colorless. The sea is immeasurable. There are no waves, only vast undulations that make distance appear and disappear like a thought half remembered.
 
-**The Silent Third Presence:** A rolled parchment map the size of a city, covered with exquisite lines, measurements, annotations, and symbols. The ink is perfect. The territory it describes does not exist.
-
-## Cosmic Asymmetry:
-
-* **The Cartographer:** A patient collector of signals, measurements, patterns, and correspondences. He believes every mystery yields eventually to sufficient observation.
-* **The Ocean:** Boundless reality itself; indifferent, ancient, and incapable of caring whether it is understood.
+The Silent Third Presence: A rolled parchment map the size of a city, covered with exquisite lines, measurements, annotations, and symbols. The ink is perfect. The territory it describes does not exist.*
 
 ---
 

@@ -1,17 +1,15 @@
 # Dialogue of the Woman of San Blas and Nature
 
----
+## Characters
+
+- **The Woman of San Blas** — A human figure anchored entirely to memory, vows, romantic fidelity, and the desperate, metaphysical weight of human waiting.
+- **Nature** — Immeasurable, cyclical, mindless matter—manifested as the rising tide, the cold salt wind, and the iron machinery of the coast.
 
 ## Setting
 
-**Time and Place:** A desolate wooden pier at the edge of the Pacific at San Blas, at the exact hour of the blue wash before dawn. The tide laps rhythmically, apathetically, against barnacle-encrusted pilings, washing away yesterday's salt deposits only to leave fresh ones.
+*A desolate wooden pier at the edge of the Pacific at San Blas, at the exact hour of the blue wash before dawn. The tide laps rhythmically, apathetically, against barnacle-encrusted pilings, washing away yesterday's salt deposits only to leave fresh ones.
 
-**The Silent Third Presence:** A rusted, salt-corroded iron winch, half-buried in gray sand. For forty years she has waited for motion; beside her sits a machine built entirely for motion, which has not moved in forty years. The iron rusts externally; the woman rusts internally. Both are locked to the same unyielding earth.
-
-## Cosmic Asymmetry:
-
-* **The Woman of San Blas:** A human figure anchored entirely to memory, vows, romantic fidelity, and the desperate, metaphysical weight of human waiting.
-* **Nature:** Immeasurable, cyclical, mindless matter—manifested as the rising tide, the cold salt wind, and the iron machinery of the coast.
+The Silent Third Presence: A rusted, salt-corroded iron winch, half-buried in gray sand. For forty years she has waited for motion; beside her sits a machine built entirely for motion, which has not moved in forty years. The iron rusts externally; the woman rusts internally. Both are locked to the same unyielding earth.*
 
 ---
 
@@ -31,7 +29,7 @@ The water is cold today. The wind comes from the south-southwest. A school of sm
 
 ---
 
-## **II. The Dissection Of Meaning**
+## **II. The Dissection of Meaning**
 
 **THE WOMAN OF SAN BLAS:**
 
